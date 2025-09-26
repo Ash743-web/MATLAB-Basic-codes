@@ -1,0 +1,18 @@
+clear all;
+clc;
+t = 0:0.0001:1;
+vm =input('Enter the voltage :');
+f = input('Enter the frequency :');
+vr = vm*sin(2*pi*f*t);
+vy = vm*sin((2*pi*f*t)-(2*pi/3));
+vb = vm*sin((2*pi*f*t)+(2*pi/3));
+hold on;
+plot(t,vr,'b','LineWidth',1);
+hold on;
+plot(t,vy,'g','LineWidth',1);
+hold on;
+plot(t,vb,'y','LineWidth',1);
+grid on;
+title('Voltage Waveform');
+xlabel('voltage');
+ylabel('time');

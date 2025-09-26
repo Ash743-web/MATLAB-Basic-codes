@@ -1,0 +1,13 @@
+clear all;
+clc;
+x = 0:0.01:2*pi;
+y1 = sin(x);
+y2 = 15*cos(x);
+yyaxis left;
+plot(x,y1,'LineWidth',4);
+xlabel('Time');
+ylabel('Amplitude');
+yyaxis right;
+plot(x,y2,'LineWidth',4);
+ylabel('Amplitude');
+title('Sin and cos function');

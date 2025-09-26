@@ -1,0 +1,10 @@
+clc;
+clear all;
+close all;
+A = imread('C:\Users\sarod\OneDrive\Documents\Ashwini folder\clg documents\abcd.jpg');
+imshow(A);
+title('input image');
+B = im2bw(A);
+subplot(1,2,2);
+imshow(B);
+title('Output image');

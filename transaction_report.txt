@@ -1,0 +1,12 @@
+transaction Report
+-------------------
+
+Total Transaction: 5
+
+Transaction details:
+Transaction 1:100.25
+Transaction 2:-50.50
+Transaction 3:75.80
+Transaction 4:-20.20
+Transaction 5:150.30
+Total:255.65

@@ -1,0 +1,11 @@
+clear all;
+clc;
+num = [1, 2];
+den = [1, 2, 3];
+num1 = [1];
+den1 = [2,1,1];
+sys = tf(num,den);
+sys1 =tf(num1,den1);
+nyquist(sys,'m o:',sys1,'g <-');
+grid on;
+title('Nyquist Plot','FontSize',18);
